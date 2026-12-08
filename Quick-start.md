@@ -1,84 +1,75 @@
-> **Chapter 1 of 31** · in game: `manual quickstart`
+> **Chapter 1 of 32** · in game: `manual quickstart`
 
-```text
-You are on the bridge of a frigate. Time stands still until you move it.
-Typing, reading, previewing and asking for help never cost time.
-```
+You have the bridge of a UEN frigate. Time stands still until you move it. Typing, reading, previewing and asking for help never cost time.
 
-### ◆ THE FIVE COMMANDS TO LEARN FIRST
+## The five commands to learn first
 
-```text
-  help                 what your role can do
-  help task            objectives: the captain's main tool
-  execute  (or  x )    let time run until something needs you
-  status               the report board (captain) or your console
-  manual <chapter>     this manual, e.g.  manual objectives
+| Command | What it does |
+|---|---|
+| `help` | what your role can do |
+| `help task` | objectives: the captain's main tool |
+| `execute (or x )` | let time run until something needs you |
+| `status` | the report board (captain) or your console |
+| `manual <chapter>` | this manual, e.g. `manual objectives` |
 
 Press Tab at any point for a menu of what can come next.
-```
 
-### ◆ YOUR XO HELPS
+## Your XO helps
 
-```text
-At each turn of the fight the XO stops time and offers numbered options:
-type an option's number to take it, or give your own orders. The FORECAST panel
-always shows what happens at the end of the next tick, and who is behind
-each action: YOU, a JOB you gave, or AUTO (an officer reacting).
-See  manual xo .
-```
+At each turn of the fight the XO stops time and offers numbered options: type an option's number to take it, or give your own orders. The **forecast** panel always shows what happens at the end of the next tick, and who is behind each action: YOU, a JOB you gave, or AUTO (an officer reacting). See `manual xo`.
 
-### ◆ AS CAPTAIN YOU SET OBJECTIVES, NOT KNOBS
+## As captain you set objectives, not knobs
 
-```text
-On their own, your officers only REACT: they keep the plant cool, arm
-point defense when missiles come, drop decoys, hold near the beacon.
-Finding, attacking and evading are OBJECTIVES you give to a group of
-stations, written as a pipeline:
-  sens | ew find              find and identify the contact
-  sens | tac | helm attack    close and kill it
-  ew | helm evade             survive its fire
-  eng | ew | helm hide        go dark
-Stations in a pipeline LINK: they share data and act on each other's
-cues. Sensors piped to Tactical feeds it a fresh track every tick; Helm
-piped to Tactical holds the ship steady when Tactical has a shot.
-  jobs                 what is running        break 2 / break all   stop
-```
+On their own, your officers only **react**: they keep the plant cool, arm point defense when missiles come, drop decoys, hold near the beacon. Finding, attacking and evading are **objectives** you give to a group of stations, written as a pipeline:
 
-### ◆ YOUR OTHER LEVERS
+| Command | What it does |
+|---|---|
+| `sens \| ew find` | find and identify the contact |
+| `sens \| tac \| helm attack` | close and kill it |
+| `ew \| helm evade` | survive its fire |
+| `eng \| ew \| helm hide` | go dark |
 
-```text
-  @tac roe free          weapons free: Tactical may fire (attack needs it)
-  @eng reactor 80        a single order to a single station (1 tick)
-  ask tac pk             a question (answered next tick)
-  posture ship defense   how officers react when not on a job
-```
+Stations in a pipeline **link**: they share data and act on each other's cues. Sensors piped to Tactical feeds it a fresh track every tick; Helm piped to Tactical holds the ship steady when Tactical has a shot.
 
-### ◆ PREVIEW BEFORE YOU COMMIT
+| Command |  |  | What it does |
+|---|---|---|---|
+| `jobs` | what is running | break 2 / break all | stop |
 
-```text
+## Your other levers
+
+| Command | What it does |
+|---|---|
+| `@tac roe free` | weapons free: Tactical may fire (attack needs it) |
+| `@eng reactor 80` | a single order to a single station (1 tick) |
+| `ask tac pk` | a question (answered next tick) |
+| `posture ship defense` | how officers react when not on a job |
+
+## Preview before you commit
+
 Append ? to see the cost and whether it would be refused:
-  CAPT ⟫ sens | tac | helm attack ?
-```
-
-### ◆ KEEP AN EYE ON THINGS
 
 ```text
-  pane 1 show map      a live map beside the log, updated every tick
-  pane 2 jobs          who is on which job, doing what
-
-Esc opens the menu. If you are new, read the next chapter:
-manual walkthrough.
+CAPT ⟫ sens | tac | helm attack ?
 ```
 
-### ◆ EXAMPLES
+## Keep an eye on things
 
-```text
-  sens | ew find; x      task Sensors and EW, then let time run
-  x -n 3                 run exactly 3 ticks
-  help attack            what each station does on an attack job
-  @eng radiators stow ?  what would stowing the radiators cost?
-  log --level=warning    only the important log lines
-```
+| Command | What it does |
+|---|---|
+| `pane 1 show map` | a live map beside the log, updated every tick |
+| `pane 2 jobs` | who is on which job, doing what |
+
+Esc opens the menu. If you are new, read the next chapter: manual walkthrough.
+
+## Examples
+
+| Command | What it does |
+|---|---|
+| `sens \| ew find; x` | task Sensors and EW, then let time run |
+| `x -n 3` | run exactly 3 ticks |
+| `help attack` | what each station does on an attack job |
+| `@eng radiators stow ?` | what would stowing the radiators cost? |
+| `log --level=warning` | only the important log lines |
 
 ---
 

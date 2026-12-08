@@ -67,23 +67,16 @@ Keys: `↑↓` select · `⏎` choose · first letter jumps (`n`, `m`, `q`) · `
 
 Hold the beacon near the moon Kessel against an unknown contact. Time limit: 90 ticks.
 
-```text
-We are on picket at Beacon 7, in orbit 1,500 km above the moon Kessel.
-An unknown contact is coasting dark toward the beacon. Command believes it is a
-raider. Stay within 500 km of the beacon until relief arrives, or neutralize
-the contact. Kessel blocks sensors and fire: use it, but don't hit it.
-Win: contact destroyed, contact withdraws beyond 500 km, or relief arrives.
-Lose: ship destroyed, or more than 5 ticks outside the patrol zone.
-```
+> We are on picket at Beacon 7, in orbit 1,500 km above the moon Kessel. An unknown contact is coasting dark toward the beacon. Command believes it is a raider. Stay within 500 km of the beacon until relief arrives, or neutralize the contact. Kessel blocks sensors and fire: use it, but don't hit it.
+>
+> **Win:** contact destroyed, contact withdraws beyond 500 km, or relief arrives.<br>
+> **Lose:** ship destroyed, or more than 5 ticks outside the patrol zone.<br>
 
 #### SANDBOX · `--scenario sandbox`
 
 Training: a contact coasts past. It does not fight back. Time limit: 90 ticks.
 
-```text
-Training run. An unidentified ship is coasting past our patrol area. Find it,
-identify it, and practice the drill. It will not fight back.
-```
+> Training run. An unidentified ship is coasting past our patrol area. Find it, identify it, and practice the drill. It will not fight back.
 
 ### Roles
 
@@ -129,8 +122,9 @@ identify it, and practice the drill. It will not fight back.
 | 25 | [Gravity and orbits](Gravity-and-orbits) | `manual orbits` |
 | 26 | [Using the console](Using-the-console) | `manual console` |
 | 27 | [Panes](Panes) | `manual panes` |
-| 28 | [Reference: ship specification](Reference---ship-specification) | `manual ref-ship` |
-| 29 | [Reference: constants and formulas](Reference---constants-and-formulas) | `manual ref-physics` |
-| 30 | [Reference: doctrine metrics](Reference---doctrine-metrics) | `manual ref-doctrine` |
-| 31 | [Glossary](Glossary) | `manual glossary` |
+| 28 | [Reference: fleets](Reference---fleets) | `manual fleets` |
+| 29 | [Reference: ship specification](Reference---ship-specification) | `manual ref-ship` |
+| 30 | [Reference: constants and formulas](Reference---constants-and-formulas) | `manual ref-physics` |
+| 31 | [Reference: doctrine metrics](Reference---doctrine-metrics) | `manual ref-doctrine` |
+| 32 | [Glossary](Glossary) | `manual glossary` |
 
