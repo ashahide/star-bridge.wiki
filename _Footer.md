@@ -1,0 +1,1 @@
+◆ Generated from the game's own text (`make wiki`); edits here are overwritten. · [Repository](https://github.com/ashahide/star-bridge) · [Design document](https://github.com/ashahide/star-bridge/blob/main/docs/DESIGN.md) · [Legal](https://github.com/ashahide/star-bridge/blob/main/LEGAL.md)
